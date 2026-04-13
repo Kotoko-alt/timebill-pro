@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #050a14;
+  font-family: 'Rajdhani', sans-serif;
+  color: #e0f0ff;
+}
+
+:root {
+  --primary: #00c8ff;
+  --primary-dark: #0088bb;
+  --accent: #00ff9d;
+  --danger: #ff3b5c;
+  --bg: #050a14;
+  --bg2: #0a1628;
+  --bg3: #0d1f3c;
+  --border: rgba(0, 200, 255, 0.15);
+  --text: #e0f0ff;
+  --text-dim: #7a9ab5;
+}
